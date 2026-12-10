@@ -2,155 +2,155 @@
   "durations": [
     {
       "spec": "e2e/changeLanguage.cy.ts",
-      "duration": 2111
+      "duration": 1940
     },
     {
       "spec": "e2e/commonSubstituteDays.cy.ts",
-      "duration": 19503
+      "duration": 20509
     },
     {
       "spec": "e2e/editRoute.cy.ts",
-      "duration": 33588
+      "duration": 33119
     },
     {
       "spec": "e2e/hastusExport.cy.ts",
-      "duration": 11505
+      "duration": 10468
     },
     {
       "spec": "e2e/lineChangeHistory.cy.ts",
-      "duration": 26649
+      "duration": 26022
     },
     {
       "spec": "e2e/lineRouteExport.cy.ts",
-      "duration": 10170
+      "duration": 8305
     },
     {
       "spec": "e2e/lines.cy.ts",
-      "duration": 12326
+      "duration": 10133
     },
     {
       "spec": "e2e/login.cy.ts",
-      "duration": 1912
+      "duration": 1506
     },
     {
       "spec": "e2e/map/createRoute.cy.ts",
-      "duration": 252000
+      "duration": 169883
     },
     {
       "spec": "e2e/map/createStop.cy.ts",
-      "duration": 273796
+      "duration": 177812
     },
     {
       "spec": "e2e/map/createTerminal.cy.ts",
-      "duration": 57045
+      "duration": 38768
     },
     {
       "spec": "e2e/map/deleteRouteGeometry.cy.ts",
-      "duration": 170788
+      "duration": 115242
     },
     {
       "spec": "e2e/map/editDepotStop.cy.ts",
-      "duration": 22954
+      "duration": 18264
     },
     {
       "spec": "e2e/map/editRouteShape.cy.ts",
-      "duration": 68813
+      "duration": 48005
     },
     {
       "spec": "e2e/map/editStop.cy.ts",
-      "duration": 116962
+      "duration": 83272
     },
     {
       "spec": "e2e/map/editStopAreas.cy.ts",
-      "duration": 97619
+      "duration": 52010
     },
     {
       "spec": "e2e/map/editTerminals.cy.ts",
-      "duration": 44711
+      "duration": 32678
     },
     {
       "spec": "e2e/map/lineRoutesOverlay.cy.ts",
-      "duration": 27969
+      "duration": 19217
     },
     {
       "spec": "e2e/map/mapFiltering.cy.ts",
-      "duration": 16725
+      "duration": 12965
     },
     {
       "spec": "e2e/occasionalSubstituteDays.cy.ts",
-      "duration": 42358
+      "duration": 12765
     },
     {
       "spec": "e2e/routeStops.cy.ts",
-      "duration": 14234
+      "duration": 15773
     },
     {
       "spec": "e2e/routeVersions.cy.ts",
-      "duration": 4527
+      "duration": 6250
     },
     {
       "spec": "e2e/searchRoutesAndLines.cy.ts",
-      "duration": 5281
+      "duration": 6904
     },
     {
       "spec": "e2e/stop-registry/hybridStop.cy.ts",
-      "duration": 77956
+      "duration": 66235
     },
     {
       "spec": "e2e/stop-registry/stopAreaChangeHistory.cy.ts",
-      "duration": 26406
+      "duration": 33747
     },
     {
       "spec": "e2e/stop-registry/stopAreaDetails.cy.ts",
-      "duration": 67537
+      "duration": 87263
     },
     {
       "spec": "e2e/stop-registry/stopChangeHistory.cy.ts",
-      "duration": 40799
+      "duration": 72365
     },
     {
       "spec": "e2e/stop-registry/stopDetails.cy.ts",
-      "duration": 126563
+      "duration": 184574
     },
     {
       "spec": "e2e/stop-registry/stopSearch.cy.ts",
-      "duration": 109430
+      "duration": 137393
     },
     {
       "spec": "e2e/stop-registry/stopVersions.cy.ts",
-      "duration": 11363
+      "duration": 15073
     },
     {
       "spec": "e2e/stop-registry/terminalChangeHistory.cy.ts",
-      "duration": 32502
+      "duration": 35312
     },
     {
       "spec": "e2e/stop-registry/terminals.cy.ts",
-      "duration": 75904
+      "duration": 87630
     },
     {
       "spec": "e2e/stopsOutOfOperationOnRoute.cy.ts",
-      "duration": 25836
+      "duration": 30968
     },
     {
       "spec": "e2e/timetableImport.cy.ts",
-      "duration": 22858
+      "duration": 25121
     },
     {
       "spec": "e2e/timetablePassingTimes.cy.ts",
-      "duration": 6315
+      "duration": 5101
     },
     {
       "spec": "e2e/timetablesReplaceAndCombine.cy.ts",
-      "duration": 23351
+      "duration": 16972
     },
     {
       "spec": "e2e/timetableValidityPeriod.cy.ts",
-      "duration": 8712
+      "duration": 6625
     },
     {
       "spec": "e2e/timetableVersionDetailsPanel.cy.ts",
-      "duration": 5232
+      "duration": 4249
     }
   ]
 }
